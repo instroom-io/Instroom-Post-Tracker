@@ -1,1 +1,10 @@
-{}
+{
+  "redirects": [
+    {
+      "source": "/((?!api/).*)",
+      "has": [{ "type": "host", "value": "posttracker.instroom.io" }],
+      "destination": "https://instroom.io",
+      "permanent": false
+    }
+  ]
+}
